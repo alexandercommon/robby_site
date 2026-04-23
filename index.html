@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robby Information</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+body { background-color: #ffffff; color: #212529; scroll-behavior: smooth; }
+.sidebar { position: sticky; top: 5rem; height: calc(100vh - 6rem); overflow-y: auto; }
+section { scroll-margin-top: 5rem; }
+.nav-link { cursor: pointer; color: #212529; }
+.nav-link:hover { color: #000000; text-decoration: underline; }
+.content-wrapper { padding-bottom: 5rem; }
+.offcanvas-body .nav-link { padding: 0.5rem 1rem; border-radius: 0.25rem; }
+.offcanvas-body .nav-link:hover { background-color: #f8f9fa; }
+@media (max-width: 991.98px) { .desktop-sidebar { display: none; } }
+</style>
+<link rel="icon" type="image/png" href="robby.png">
+<meta property="og:title" content="Robby Information" />
+<meta property="og:description" content="Everything you need to know to care for Robby" />
+<meta property="og:image" content="robby_big.png" />
+<meta property="og:type" content="website" />
+</head>
+</head>
+<body>
+<nav class="navbar navbar-light bg-light border-bottom sticky-top">
+<div class="container-fluid">
+<button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<a class="navbar-brand ms-2" href="#">Robby Information</a>
+<div class="d-none d-lg-block">
+<span class="text-muted small">Everything you need to know to care for Robby</span>
+</div>
+</div>
+</nav>
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+<div class="offcanvas-header border-bottom">
+<h5 class="offcanvas-title">Contents</h5>
+<button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+</div>
+<div class="offcanvas-body">
+<ul class="nav flex-column" id="mobile-nav-list"></ul>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row">
+<nav class="col-lg-3 col-xl-2 desktop-sidebar bg-light border-end py-4 sidebar">
+<h6 class="text-uppercase fw-bold mb-3 px-3 small text-secondary">Outline</h6>
+<ul class="nav flex-column" id="desktop-nav-list"></ul>
+</nav>
+<main class="col-lg-9 col-xl-10 px-md-5 content-wrapper">
+<div id="main-content"></div>
+</main>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const siteData = {
+  "About Robby": [
+    {
+      "header": "",
+      "paragraphs": [
+        "Robby is probably the sweetest and kindest cat I’ve ever met, no exaggeration\!",
+        "He loves hugs generally, and does not mind being squeezed and held tight, in just about any way. He has no trouble having his body touched anywhere. Although, he can often be active, so sometimes he might not want to sit still for a long hug or cuddle.",
+        "He is generally pretty active when he’s awake. He enjoyed exploring my house, looking out the window, jumping around and playing with toys or pieces of stuff, and occasionally zooming around, and even a bit of running away and a tad bit of chasing.",
+        "Generally though, I do NOT think he was teased or taught to play with human hands or bodies as toys. He views hands and people as very friendly safe objects, and I HIGHLY suggest you continue that. Many cats view rough play as human aggression, and can often make them feel bullied. Even small amounts can affect them this way (I’ve seen it often), even if temperaments differ. He didn’t attempt to wrestle or play rough with me, but if he does, I’d suggest redirecting it to a toy of some kind.",
+        "His previous owners were eldery. Just mentioning that in case it helps understand his behavior. The last few months before I picked him up, my relatives' house was getting dirtier and dirtier sadly. It wasn’t horrible, but it was objectively extremely untidy. Consequently, he might either tolerate messes, or alternatively dislike them. This is mostly a note for when he gets older, he might get more picky.",
+        "However, he was very very loved and cherished\! So that’s good.",
+        "Some of his favorite activities are looking out the window, playing, and cuddling. I’d suggest having one or two window areas that’s accessible to him.",
+        "He loves cat scratches, especially the sisal rope variety, even though he doesn't have claws.",
+        "He’s also very clumsy\! So be careful\! You might want to keep a closer eye on him the first few days."
+      ]
+    }
+  ],
+  "Care Tips": [
+    {
+      "header": "Preface",
+      "paragraphs": [
+        "You’re welcome to ignore all the stuff I’m about to write\!",
+        "I’m just writing down anything I can think to share. Sorry if I say anything you already know. Robby is honestly outrageously easy to take care of. Sorry I’m so verbose as well.",
+        "Most of this stuff is standard cat procedure combined with my observations on Robby.",
+        "Also, as a general rule, lots of fancy pet stuff, unless they are for solving a specific problem, are not worth the money\! Cats are just as happy with literal trash most of the time as they are fancy things."
+      ]
+    },
+    {
+      "header": "First few days",
+      "paragraphs": [
+        "I’d suggest considering having a room or area where you can close him off, or have be his “home base” for the first few days. He’s very active, and enjoys exploring, which could be a problem if you want to sleep, or you’re worried about him getting into things while you’re not there. However, you might not need to, as I’ve never seen him get into anything he shouldn’t at my house. This also sometimes helps them have a safe place from which to explore the new house. HOWEVER, this is totally optional, and you might not find the need to do this. Plus, Robby is not at all an anxious cat.",
+        "While he is exploring your house, every now and then, I’d suggest picking him up and moving him back to the litterbox, so he always knows where it is. This is obviously less of a consideration if the house isn’t that big. You can keep the food and water near this area at first too, if you want, so it’s all in one place for him. After the first few days, you can try moving stuff around if you want, or putting food / litterboxes in multiple areas. I’d suggest not moving stuff around a ton the first few days, just to make the transition easy on him. This is all standard cat introduction procedure, by the way.",
+        "Unfortunately, I do think he might still have a bit of a sore back\! Poor guy\! He probably wasn’t used to running around for the last year or so, and maybe got too excited, or fell at some point when I wasn’t home, so keep an eye on that. All of his x-rays looked perfect, thankfully.",
+        "He’s pretty clumsy and not athletically inclined\! Although this does not damper his self-confidence, so be careful with him climbing around\!"
+      ]
+    },
+    {
+      "header": "Litterbox",
+      "paragraphs": [
+        "Robby is very good about using the litterbox, and never had any accidents the whole time he was with me. I don’t think you’ll have any issues at all whatever you do. I’d suggest having the main litterbox in the area where you think he’ll be spending the most amount of time, or where you’d like him to do so. I used to keep my cat’s litterbox near my bedroom so he could be closed off in there if necessary, and so it was nearby at nighttime. Please don’t put it too far out of the way\! That can encourage kitty to avoid going to the bathroom\! That’s bad for their little kidneys\! Plus it makes it more likely that they might have an accident of course.",
+        "Please keep the litterbox decently lit 24/7. Cats need light to see like people, they aren’t magical. Cats generally like nightlights and can sometimes be afraid of the dark like people.",
+        "The litterbox does NOT need to smell\! I promise. Just like a human bathroom, they only smell if they aren’t tidy. It only gets smelly if you don’t clean the litter, the box, if it gets too low, or if he doesn’t cover messes well (which he seems to try to do). I used to always ask my visitors if my house was smelly at all, then when they said no, I’d point out they were standing directly next to the litterbox.",
+        "I would highly suggest switching to pine litter. You can buy this in bulk at Tractor Supply for crazy cheap, I HIGHLY recommend it. Note - you scoop it differently than clumping clay litter. More on that below",
+        {
+			"type": "imageLink",
+			"name": "Pine Litter",
+			"imagePath": "litter.png",
+			"linkUrl": "https://www.tractorsupply.com/tsc/product/tractor-supply-pine-pellet-stall-bedding-40-lb-2181006",
+			"size": "200px"
+		},
+        "I recommend large wide flat litterboxes like the large metal one. Unless he somehow makes a mess kicking stuff over the side, in which case, you could try one with a higher side, or even just stick some cardboard or a blocker around the edge of the box to prevent that. Cats almost universally dislike the high sided litterboxes, don’t ever buy one honestly.",
+        "Never let the litter get too low\! They shouldn't easily be able to dig to the bottom of the box. This will cause messes to pool or stick to the litterbox, which can be smelly and nasty, and make the cats not want to go to the bathroom. If it gets low, just top it off until you change it.",
+        "I’d suggest observing his bathroom timings, and cleaning up a bit after he goes. If you have clay clumping litter, letting it dry for a few hours can make it much easier to clean, as it takes time to clump. With the pine, you don’t have to wait as long.",
+        "You’ll probably want to change out the litter about once a week at least, depending on how messy it gets. There’s always tiny particles that are hard to remove no matter how careful you are, they also know this better than us.",
+        "The litter scoops he came with aren’t great. You might want to grab some new ones. Personally, I’d recommend having both a very fine-grained litter scoop and a wider one. This way you can keep it super clean. However, it’s up to you, and not everybody likes to clean it as carefully as I do. Metal is usually better than plastic, obviously, as it’s more cleanable.",
+        "Note - scooping pine litter is a bit different than scooping clumping clay litter. The pine pellets turn to powder when they absorb moisture, and stick to any solids. First you remove solids, then scoop out the CLEAN litter pellets and remove the leftover power. You can also use a sifting / filtering litterbox, which would just be a tiny cheap plastic litterbox with holes. I used to scoop the clean pellets into a clean tiny bin, dump out the remaining power, and dump back in the pellets.",
+        "I highly recomend getting a litter genie for litter disposal, or a similar product. It's basically a trash can that has an odor seal contraption. For years I just used nested plastic or paper bags, which is fine, but the litter genie type products are AMAZING!",
+        {
+			"type": "imageLink",
+			"name": "Litter Genie",
+			"imagePath": "genie.png",
+			"linkUrl": "https://a.co/d/09z2wrd0",
+			"size": "200px"
+		},
+      ]
+    },
+    {
+      "header": "Post litterbox usage cleaning",
+      "paragraphs": [
+        "I personally always check their bottom and paws immediately after they use the litterbox, and keep a roll of toilet paper ready for this purpose, just for peace of mind. With Robby, he only was a tad dirty one time right after he first got to my house. He’s been completely clean every time\!",
+        "Doing this can be a bit of a wrestling match. I usually have one hand holding their leg spread while my elbow is gently pushing down on their neck a bit, and clean with the other hands. However, Robby is extremely open to touching everywhere, so you won’t have too much trouble.",
+        "If you chose to clean him, reward him with a treat\! Classical conditioning. It works very well with cats - don’t let anyone tell you differently.",
+        "You can also check and wipe all four paws as well. Robby has NO problem with having his paws touched.",
+        "Having a larger litterbox also greatly prevents them from getting dirty, because they have more room to move around and get situated, and cover up after they are finished."
+      ]
+    },
+    {
+      "header": "Dry food",
+      "paragraphs": [
+        "Currently, I have him eating his dry Meow Mix at night, and I give him several bowls of wet food throughout the day. Usually not more than one or two can worth during the day. He usually only likes to eat a large spoonful at a time of the wet food.",
+        "The problem is that he generally craves the dry food.The cheaper ones are often sprayed with some sort of appetite stimulant. Some cats become overly accustomed to the cheap dry food, and lose interest in the wet food, which is what I think happened to him, a bit. He probably didn’t have wet food for a decent while before he came to me. He’s starting to enjoy the wet food though, which is why I’ve been taking away the dry food during the day.",
+        "I would suggest transitioning him to a higher quality dry food, such as Tiki Cat dry food, or something similar. You might have to mix it in with the Meow Mix to get him to eat it. You could also just keep him on a mix of both, if you want. Although technically, the meow mix is nutritionally complete, it’s just kinda low-quality, and might lead to unforeseeable unknowable health issues later in life. Sadly, there’s hardly any decent cat food health studies on stuff like that though.",
+        "However, you might have to do a bit of math to make sure he doesn’t lose too much weight\! Cats should never go more than a day MAX without eating something, as their little livers and bodies can’t handle it for some reason.",
+        "Dry food almost always has more calories than wet food.",
+        "When leaving out dry food. I’d suggest not leaving out more than a day or a half-day at a time. They do generally prefer food fresh from the bag. If pieces are left over, I’ll either mix them in with the new food, or just dump it out if it’s just a few containers.",
+        "Please don’t leave the dry bowls unwashed for more than a few days. They get greasy and grimey with dust and hairs\!",
+        "Robby tends to miss food in bowls if it goes to the edges. I suspect he’s used to heaping piles of food, so he doesn’t look carefully for leftover food in the bowl. I often will shake the dry food bowl to smooth it out, or scoop the leftover wet food to the center and reoffer it to him again.",
+		{
+			"type": "imageLink",
+			"name": "Tiki Cat Dry Food",
+			"imagePath": "tiki_dry.png",
+			"linkUrl": "https://tikipets.com/product-category/tiki-cat/tiki-cat-dry-food/",
+			"size": "200px"
+		},
+      ]
+    },
+    {
+      "header": "Wet food",
+      "paragraphs": [
+        "The MAIN reason for the wet food at all is to make sure they get enough moisture\! Cats are very prone to kidney issues, and lots of water helps.",
+        "You’re going to have to watch his eating habits and watch the portions to see what to do. If he’s prone to overeating, even with a healthier, less addictive dry food, you might have to continue a meal-based system like I’m doing currently. Ideally you’d have out a boring healthy dry food throughout the day, which he can graze on, and the wet food would be a tasty treat a few times a day.",
+        "I’d suggest buying a variety of wet foods, to keep it fun and appealing. Just like with the dry food, the cheaper wet food sometimes is more addictive. You can also mix wet foods, but that’s kind of a pain - I never personally did it. You might also find he likes certain things like chicken and fish, or vice versa.",
+        "As with the dry food, I’d HIGHLY recommend Tiki Cat wet food. It’s human quality, and actually smells pretty tasty by human standards most of the time. However, the main goal is just to give him plenty of moisture.",
+        "The majority of cats prefer pate wet food (smooth and goopy) as opposed to chunky, however some cats love it. Also, most cats generally prefer seafood flavors over poultry. He generally didn’t show as much interest in the chicken flavor wet foods when I bought it, so I stuck to seafood after that.",
+        "If they aren’t interested in eating wet food, and you want them or need them too, a little parmesan cheese, a kitty food topper, or treats on top can encourage them",
+        "As noted earlier, Robby tends to miss some of the leftover wet food. Usually you can scoop it back near to the center and he’ll finish it. Or you can just offer it to him later.",
+		{
+			"type": "imageLink",
+			"name": "Tiki Cat Pate Variety Pack",
+			"imagePath": "tiki_pate.png",
+			"linkUrl": "https://a.co/d/02YG3neG",
+			"size": "200px"
+		},
+      ]
+    },
+    {
+      "header": "Treats",
+      "paragraphs": [
+        "Robby doesn’t like Temptations brand treats, which is SHOCKING, as I’d say about 90% of cats like them. You might have to experiment to see which type of treats he likes for training purposes.",
+        "He likely would like “Churu” (meaty GoGurt-type things) or the other off-brand equivalents. Again, I recommend Tiki Cat’s version, Tiki Cat Stix. I haven’t tried this with him though. You can reseal them and give the rest later."
+      ]
+    },
+    {
+      "header": "Bowl Selection",
+      "paragraphs": [
+        "For starters, don’t bother with expensive pet bowls, unless they have for specific need that needs to be addressed\! Most of them are just scams.",
+        "Cats don’t need elevated bowls generally, as their spine is VERY different from ours, and bending over isn’t the same issue as it is with us.",
+        "Generally, I’d suggest low sided bowls for both eating and drinking, as low as possible. (People say this is because of “whisker stress”, but I’m not convinced that’s real. I think it’s simply easier to eat out of a shallow plate\!) I often use a tea saucer or small low-edged bowl, even for dry food.",
+        "For water, a lot of people prefer a large, deep, heavy dish to prevent them from knocking it over. However, this is mostly a problem in a tight space. We want them to drink as much as possible\! Make sure they can reach the water level without having to stick their face in too low. For my cat, I chose a large wide rim shallow bowl.",
+        "As mentioned, you’ll probably want a few different bowls for each purpose that you can swap out and put in the dishwasher. My rule is I don’t let kitty eat from a plate I wouldn’t myself eat from.",
+        "Just like the litterbox, keep the food and water area decently lit during eating times.",
+		{
+			"type": "image",
+			"name": "Flat bowl",
+			"imagePath": "bowl.png",
+			"size": "200px"
+		}
+      ]
+    },
+    {
+      "header": "Water",
+      "paragraphs": [
+        "Generally, I’d suggest changing the water at least once a day, more than that if you think of it. This is just to make sure it doesn’t get stale - cats are picky\! Plus, they need lots of water to prevent kidney issues, as mentioned.",
+        "I eventually switched to water from a Brita pitcher for my cat because of my lead pipes, but plenty of cats have lived to old-age drinking tap water or whatever else."
+      ]
+    },
+    {
+      "header": "Bathing",
+      "paragraphs": [
+        "I gave him a bath when he first arrived because he was a little smelly with non-cat smells. I did this WITHOUT drugs, and it honestly wasn’t that hard at all. He’s a very nice sweet kitty, and he’ll let you bathe him, not that he’ll like it. Drugs make this process easier (Gabapentin, you can get it easily from the vet. More on this below)",
+        "Note - this is easier with two people. You’ll get wet by yourself (I used to do it naked when by myself).",
+        "To bathe him, make sure you have a relatively large dumping implement, like an old Folgers plastic coffee canister, and a plastic tub to use as the bath tub. Filling up an entire bath tub for a tiny cat takes too long, and actually makes it harder.",
+        "Generally, it’s easier to do bath time in a small room, like a smaller bathroom, where it’s hard to escape. I did the entire washing process with him in my shower stall, so I could use his hands without him escaping or making a mess.",
+        "First step - get your stuff ready before bathtime, maybe the day before. THEN grab him later on after he forgot about that, so he’s not suspicious of bathtime. I kept mine right by my shower stall. Honestly though, he’s so nice, I don’t think he’d even try to escape anyway, even if he knew.",
+        "The second step is to trap him in the room before you start getting the warm water ready, so he for sure can’t hide at that point.",
+        "Fill up the tub with warm-ish water, not hot or cold. Put him in the tub, and pour water on the areas that need washing. Then lather him up with soap, and rise it off with the water in the tub. You can also fill up with water from the tap to rinse him off if you want to be extra careful not to get soapy water onto him.",
+        "This works well for his back obviously, but getting his belly and other parts is more work. You’ll probably have to hold him by the armpits with one hand, and dump the water on him with the other. It’s not that hard honestly, but you’ll get wet for sure\!",
+        "Ideally you’d blow-dry him, but Robby is afraid of blow driers\! So you’ll have to carefully towel dry him, probably with multiple towels. Get as much water out as you can before brushing. If you get him wet and don’t blow dry, there’s a chance it could actually lead to mats, which are a huge hassle.",
+        "It’s not that hard to do all this honestly, but it takes awhile.",
+        "He’s very thoroughly washed, so you probably won’t have to do this for a long time, if ever. Cats do not sweat or produce body oils, so they basically never get dirty on their own. This is more for future reference.",
+		{
+			"type": "image",
+			"name": "Bath tub",
+			"imagePath": "tub.png",
+			"size": "200px"
+		}
+      ]
+    },
+    {
+      "header": "Bath soap selection",
+      "paragraphs": [
+        "To REALLY get his fur clean, use a bit of human and animal safe dishwashing liquid (Dawn). This is commonly used in veterinary care for this purpose. This is what I used to wash him when I first got him.",
+        "You can also use pet specific shampoo and conditioner. The conditioner step is the same as the washing step, just with an extra lather and rinse step. This does not remove as much grease, which is the idea, and doesn’t dry out their skin and fur as much."
+      ]
+    },
+    {
+      "header": "Training and behavior modification",
+      "paragraphs": [
+        "As mentioned, cats are HIGHLY trainable. My cat knew how to shake, stand, and roll over by verbal command. The smarter they are, the easier it is. Robby is somewhere between average to intelligent, so you’ll have no trouble training him to do stuff, or not do stuff.",
+        "To make a cat DO something, generally you make it pleasant for them. If you want a cat to shake hands for example, you give them the command, verbal or otherwise, then have them do it, then give them a treat or reward. I once trained a friend’s cat to shake hands by rewarding her with pets\! It doesn’t have to be food. Robby is very dog-like, so you can teach him easily.",
+        "To train them to NOT do something, you make it inherently unpleasant for them. For example, to keep him off the counter, put a few strips of double-sided tape around the edge, a motion activated noise or air puff, etc. Once they get used to that being unpleasant, you can sometimes remove the tape or object, etc. Another example, say to keep them out of an area, might be to put a sticky mat, or tin foil mat on the floor in that area.",
+        "Also, if you want them to NOT do something, give them an acceptable alternative. If you don’t want them on the counter for example, give them a cat tree near the kitchen where they can see what you’re doing, that they ARE allowed on.",
+        "If you’re having an issue with kitty, watch and see what emotional need or desire they are getting out of the action, and give them an acceptable alternative, reward them for it, and make the alternative unpleasant in some way. For example, if there’s bathroom accidents, they could have a bladder or digestive issue, the litterbox might be too dirty, or the room might be too dark.",
+        "DO NOT DISCIPLINE A CAT PHYSICALLY OR VERBALLY other than saying a firm but gentle no. They will never understand this, and perceive this as hostility. If you don’t believe me, watch videos of mother cats with their kittens. When the kittens are difficult they’ll be ignored, or forced to endure things (like baths) anyway.",
+        "If you MUST show a cat you’re unhappy, sometimes, disengagement or separation is the way to go. Putting them in a “punishment area” is not a great idea, because then they’ll associate that area with punishment."
+      ]
+    },
+    {
+      "header": "Crates",
+      "paragraphs": [
+        "Robby is very easy to manipulate, so getting him into a crate shouldn’t be a big issue at all. However, I’d suggest leaving the crate around as a “house” for him 24/7, especially in an accessible area. Usually cats like crates, as they enjoy cozy little spaces.",
+        "I’d suggest securing the crates in the car for a long car ride. If you want, you can get crates that have seatbelt connectors on them. My cat had a car harness, but I’m not sure Robby would like being restrained like that.",
+        "Often, conventional wisdom says letting them lose in a (stationary) car is a bad idea, but Robby might not mind."
+      ]
+    },
+    {
+      "header": "Nail trimming",
+      "paragraphs": [
+        "Robby has his back claws, which might need to be trimmed from time to time. He’s so gentle and nice, this shouldn’t honestly be hard at all.",
+        "Back claws grow way slower than front claws, so this might not be an issue really, if ever. They might get worn down over time on their own.",
+        "Trim them in BRIGHT LIGHT. The brighter the light the better, because sometimes it’s hard to see the tiny little claws.",
+        "For the trimming procedure, I’d suggest using your elbow to gently pin down his head area, and use your hands to do the trimming. Use your pointer and thumb to squeeze the edge of the claw out (this doesn’t hurt them), hold it like that, then trim off just the tip of the claw. Be sure not to hit the growing part of the claw (the “quick”).",
+        "You don’t have to do all eight toes at once, especially when you first get started. After you trim one or two claws, or if he gets wiggly, give him some sort of a treat as reward. If you do this regularly, he’ll quickly learn to like it. My cat used to drool while I trimmed his claws.",
+        "If you’re not comfortable doing this, your local vet can do it for about $20 or so.",
+		{
+			"type": "image",
+			"name": "Nails",
+			"imagePath": "nails.png",
+			"size": "350px"
+		}
+      ]
+    },
+    {
+      "header": "Tooth brushing",
+      "paragraphs": [
+        "Cat oral health is a big issue. Although most cats don’t really use their teeth much, they can get super dirty, resulting in a lot of pain and medical issues down the line.",
+        "Robby had a decent amount of plaque built up when I got him, so I obtained drugs, drugged him, and brushed his teeth VERY thoroughly. You’ll probably want to do this again soon to make sure his gums are still cleaned up and doing well.",
+        "It’s honestly not that hard at all, and you can probably do it without drugs, because he’s so nice and forgiving.",
+        "Use the provided meat-flavored toothpaste and a tiny cat toothbrush.",
+        "Sit cross-legged on the floor, hold him sitting down pointing away from you, and gently grab his head, tilting it back against the side of one of your knees. Squeeze him gently with your thighs to keep him from squirming too much. Use your hand that’s holding him to open his mouth if necessary, and brush the teeth. You can also brush the sides of the teeth with his mouth not open to get the sides.",
+        "If you need his mouth open, just stick your finger against his teeth and gently but firmly push it open, with your finger between his teeth or gum area. Trust me, he won’t bite you. I promise.",
+        "After that, just brush his teeth like you would a person’s teeth. It’s a bit easier as their teeth have a lot more space between them.",
+        "Alternatively, the vet could help with this. I wouldn’t trust them as much with this however. They like to sometimes completely sedate them and do it, which isn’t ideal. Also, they don’t usually pay enough attention to cat’s teeth (or cats in general).",
+        "Brushing his teeth, while inconvenient, will save him pain in the future and save YOU future vet bills."
+      ]
+    },
+    {
+      "header": "Brushing and fur care",
+      "paragraphs": [
+        "Robby as LONG fur\! However, his fur is super soft and fluffy, so it doesn’t stick together much, which should help him get less mats. He also doesn’t really shed that much. I only see a tiny bit of fur around from his time at my place.",
+        "Generally, you’ll want to brush him at least once a week or so with a soft brush, similar to a hair bush.",
+        "The areas he’s most likely to get stuck are the sides of his face / neck area, and his armpits and sides. Honestly, he probably won’t be at risk of mats anywhere else.",
+        "Brushing also removes excess hair that can come off as shedding.",
+        "If he DOES get a mat, be very careful not to hurt his skin by pulling in any direction. Cut off as much of the mat as you can get off with scissors. Sometimes that enough is enough to loosen it up and have it come out.",
+        "To get the base of the mat, I’d suggest putting a metal comb under the base of the mat if possible, and clipping it. That will allow you to clip close to his skin without hurting him. That usually loosens it up, and sometimes allows it to come out just by doing that. Obviously he’ll be very wiggly during this, so just take your time and be careful.",
+        "If none of that gets the mat out, you can try one last thing. Very very firmly and carefully grab and hold the base of the mat, so that his skin does not get pulled. You can then use your other hand alongside your firm grip on the base to rip the fur in the mat apart a bit. Generally try to pull SIDEWAYS, as that usually loosens up the mat more than pulling up and down.",
+        "You’re also welcome to call me if this ever happens\! I used to do this all the time with my kitty."
+      ]
+    },
+    {
+      "header": "Hairballs",
+      "paragraphs": [
+        "With regular brushing, hairballs will be WAY less of an issue.",
+        "Sometimes, the hair they eat while cleaning themselves comes out as hairballs. This happens more with long-haired cats, as you can imagine. It’s ok, so long as it doesn’t happen too frequently.",
+        "A hairball will look like a long nasty brownish wet tube. It’ll smell a little bad, like bile. It’s not that bad honestly, just throw it in the toilet and wash up.",
+        "Also, sometimes fur will get “knitted” together in their intestines inside their waste, and come out when they go to the litterbox. So if it seems waste is strung together, that’s likely what it is."
+      ]
+    },
+    {
+      "header": "Drugs",
+      "paragraphs": [
+        "I’m providing Robby with a few Gabapentin doses. For teethbrushing, I’d suggest giving him two tablets of 50mg each crushed in some wet food (or something like that you know he’ll eat) about two hours before you want him to go to sleep. It’ll make him drowsy and relaxed.",
+        "Generally, it doesn’t see to have a strong effect on him, so might need a bit more in the future if it’s something more stressful.",
+        "Also, sometimes the effects can last up to twenty-four hours.",
+        "Please brush his teeth again soon\! They were a tad dirty."
+      ]
+    },
+    {
+      "header": "Suggested activities and playing",
+      "paragraphs": [
+        "Robby’s favorite things are playing, exploring, and spending time with his people\!",
+        "He loves string-related toys and goes crazy hunting and trying to catch them. Be careful\! I’m worried he kinda hurt his back recently jumping around too much. He’ll absolutely jump into things, and make jumps he can’t land\! Silly kitty.",
+        "I highly recomend 'wiggly worm' toys, which are just fuzzy little strings that look like animals. Most cats LOVE them. Be careful not to get the ones with the eyes, they can come off! You can try them if you want, but be careful. You can attach the worms to a wand with a string. You can make the wands and worms yourself though, but they're so cheap, it's almost not worth it.",
+        "When playing with toys with him, he might need a break every few minutes. This is pretty normal for cats. You can have the toy \"hide\" during this time, or something like that. I'm sure you'll come up with your own rhythym.",
+        "He sometimes like ball or stuffed animal type toys, particularly if he can grab them and kick them, or throw them around a bit.",
+        "He loves catnip related toys and toys filled with catnip.",
+        "His previous owners, our relatives, apparently used to carry him around the neighborhood in his carrier\! So he might love to have a catio, a cat stroller, an outside cat tent, or anything like that. I haven’t had a chance to try that with him.",
+        "He loves exploring\! He might even enjoy going to another person’s house, but you’ll need to be careful with that. Wait for him to settle in a bit before you consider trying that. Cats in general mostly don’t like leaving their area. Only a small number of cats are “explorer cats”.",
+        "Please be careful with anything that looks or seems like a toy but is ingestible, particularly strings. Cats cannot easily remove things from their mouth because of their spikey tongues, so they can easily swallow stuff they shouldn’t",
+        "He loves typical cat scracthers, particually sisal (twine-type stuff) scratchers, even though he doesn't have claws. You don't have to spend a lot of money on those. I personally made some myself, because ten years ago the selection was WAY worse than it was now. Just don't let them eat any lose rope, obviously!"
+      ]
+    },
+    {
+      "header": "Suggested Items / Links",
+      "paragraphs": [
+      	{
+
+      	},
+      	{
+			"type": "textLink",
+			"text": "Pine Litter",
+			"url": "https://www.tractorsupply.com/tsc/product/tractor-supply-pine-pellet-stall-bedding-40-lb-2181006"
+		},
+
+      	{
+			"type": "textLink",
+			"text": "Tiki Cat Pate Variety Pack",
+			"url": "https://a.co/d/02YG3neG"
+		},
+
+      	{
+			"type": "textLink",
+			"text": "Tiki Cat Dry Foods",
+			"url": "https://tikipets.com/product-category/tiki-cat/tiki-cat-dry-food/"
+		},
+
+      	{
+			"type": "textLink",
+			"text": "Litter Genie",
+			"url": "https://a.co/d/09z2wrd0"
+		},
+
+      	{
+			"type": "textLink",
+			"text": "Tiki Cat Stix",
+			"url": "https://tikipets.com/product-category/tiki-cat/tiki-cat-treats/stix/"
+		},
+		{
+			"type": "textLink",
+			"text": "Wiggly worms",
+			"url": "https://a.co/d/05GVBspi"
+		},
+		{
+			"type": "textLink",
+			"text": "Cat wand",
+			"url": "https://a.co/d/05yiU1Fy"
+
+		},
+		
+        "Sisal Cat Scratchers (doesn't have to be exspensive)",
+        "Fine-grained litter scoop (metal if possible)",
+        "Course-grained litter scoop (metal if possible)",
+        "Flat-ish bowls or plates for food (human or animal grade is fine, doesn't have to be fancy)",
+        "Less flat, but decently wide bowls for water"
+      ]
+    }
+  ]
+};
+const desktopNav = document.getElementById('desktop-nav-list');
+const mobileNav = document.getElementById('mobile-nav-list');
+const contentArea = document.getElementById('main-content');
+Object.keys(siteData).forEach(sectionTitle => {
+const sectionId = sectionTitle.replace(/\s+/g, '-').toLowerCase();
+const sectionWrapper = document.createElement('section');
+sectionWrapper.id = sectionId;
+const sectionHeading = document.createElement('h1');
+sectionHeading.className = 'mt-5 mb-4 border-bottom pb-2 fw-bold';
+sectionHeading.innerText = sectionTitle;
+sectionWrapper.appendChild(sectionHeading);
+const desktopMainItem = document.createElement('li');
+desktopMainItem.className = 'nav-item';
+desktopMainItem.innerHTML = `<a class="nav-link fw-bold text-dark" href="#${sectionId}">${sectionTitle}</a>`;
+desktopNav.appendChild(desktopMainItem);
+const mobileMainItem = document.createElement('li');
+mobileMainItem.className = 'nav-item';
+mobileMainItem.innerHTML = `<a class="nav-link fw-bold text-dark" href="#${sectionId}" data-bs-dismiss="offcanvas">${sectionTitle}</a>`;
+mobileNav.appendChild(mobileMainItem);
+siteData[sectionTitle].forEach(sub => {
+let targetContainer = sectionWrapper;
+if (sectionTitle !== "Short Info" && sub.header !== "") {
+const subId = sub.header.replace(/\s+/g, '-').toLowerCase();
+const subSection = document.createElement('section');
+subSection.id = subId;
+const subHeading = document.createElement('h3');
+subHeading.className = 'mt-4 mb-3';
+subHeading.innerText = sub.header;
+subSection.appendChild(subHeading);
+sectionWrapper.appendChild(subSection);
+targetContainer = subSection;
+const desktopSubItem = document.createElement('li');
+desktopSubItem.className = 'nav-item ms-3';
+desktopSubItem.innerHTML = `<a class="nav-link py-1 text-secondary small" href="#${subId}">${sub.header}</a>`;
+desktopNav.appendChild(desktopSubItem);
+const mobileSubItem = document.createElement('li');
+mobileSubItem.className = 'nav-item ms-3';
+mobileSubItem.innerHTML = `<a class="nav-link py-1 small text-secondary" href="#${subId}" data-bs-dismiss="offcanvas">${sub.header}</a>`;
+mobileNav.appendChild(mobileSubItem);
+}
+sub.paragraphs.forEach(item => {
+if (typeof item === 'string') {
+const p = document.createElement('p');
+p.className = 'mb-3 lh-lg';
+p.innerText = item;
+targetContainer.appendChild(p);
+} else if (item.type === 'imageLink') {
+const link = document.createElement('a');
+link.href = item.linkUrl;
+link.className = 'img-container';
+const img = document.createElement('img');
+img.src = item.imagePath;
+img.alt = item.name;
+img.className = 'img-fluid img-autofit';
+img.style.maxWidth = item.size;
+img.style.maxHeight = item.size;
+img.style.objectFit = 'contain';
+img.style.border = 'none';
+link.appendChild(img);
+targetContainer.appendChild(link);
+} else if (item.type === 'image') {
+const div = document.createElement('div');
+div.className = 'img-container';
+const img = document.createElement('img');
+img.src = item.imagePath;
+img.alt = item.name;
+img.className = 'img-fluid img-autofit';
+img.style.maxWidth = item.size;
+img.style.maxHeight = item.size;
+img.style.objectFit = 'contain';
+img.style.border = 'none';
+div.appendChild(img);
+targetContainer.appendChild(div);
+} else if (item.type === 'textLink') {
+const tLink = document.createElement('a');
+tLink.href = item.url;
+tLink.innerText = item.text;
+tLink.className = 'd-block mb-3 text-primary text-decoration-underline';
+tLink.target = '_blank';
+targetContainer.appendChild(tLink);
+}
+});
+});
+contentArea.appendChild(sectionWrapper);
+});
+</script>
+</body>
+</html>
